@@ -24,6 +24,6 @@ Classical physics and mathematics rely on smooth, infinitely divisible continua 
 The framework is self-certifying. You can rerun all 23 computational checks (including Zeno bounds, Axiom 4 transitions, and the SHA-256 Spin-Sweep seal) via Python:
 
 ```bash
-git clone [https://github.com/your-username/mirror-quilt-framework.git](https://github.com/your-username/mirror-quilt-framework.git)
+git clone [https://github.com/absolutesettheory/](https://github.com/your-username/mirror-quilt-framework.git)
 cd mirror-quilt-framework/src
 python3 certify_mirror_quilt_v3.py ../assets/Mirror_Quilt_and_Twist.png ../assets/Mirror_Quilt_3D.png
